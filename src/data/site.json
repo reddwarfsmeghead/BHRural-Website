@@ -1,0 +1,33 @@
+{
+  "site": {
+    "name": "B & H Rural Contracting",
+    "shortName": "B&H Rural",
+    "tagline": "Veteran-owned rural contracting and livestock management.",
+    "description": "B & H Rural Contracting provides practical livestock, farm management, forestry mulching, yard construction, and rural property support for landholders and agricultural operations.",
+    "url": "https://bhruralcontracting.com.au",
+    "phone": "0401 312 877",
+    "phoneHref": "tel:+61401312877",
+    "email": "info@bhruralcontracting.com.au",
+    "emailHref": "mailto:info@bhruralcontracting.com.au",
+    "serviceArea": "Rural properties, hobby farms, and agricultural operations",
+    "owner": "B & H Rural Contracting"
+  },
+  "nav": [
+    {
+      "label": "Services",
+      "href": "#services"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Work",
+      "href": "#gallery"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ]
+}

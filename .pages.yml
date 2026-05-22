@@ -1,0 +1,98 @@
+media:
+  input: public/uploads
+  output: /uploads
+  rename: safe
+  extensions: [png, jpg, jpeg, webp, avif, gif, svg, pdf]
+
+content:
+  - name: website
+    label: Website content
+    type: group
+    items:
+      - name: site_settings
+        label: Site settings
+        type: file
+        path: src/data/site.json
+        format: json
+        fields:
+          - name: site
+            label: Business details
+            type: object
+            fields:
+              - name: name
+                label: Business name
+                type: string
+                required: true
+              - name: shortName
+                label: Short name
+                type: string
+              - name: tagline
+                label: Tagline
+                type: string
+              - name: description
+                label: SEO description
+                type: text
+              - name: url
+                label: Website URL
+                type: string
+              - name: phone
+                label: Display phone
+                type: string
+              - name: phoneHref
+                label: Phone link
+                type: string
+                description: Use tel:+61... format.
+              - name: email
+                label: Display email
+                type: string
+              - name: emailHref
+                label: Email link
+                type: string
+                description: Use mailto:name@example.com format.
+              - name: serviceArea
+                label: Service area
+                type: text
+              - name: owner
+                label: Internal owner/note
+                type: string
+          - name: nav
+            label: Navigation links
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label} → {href}"
+            fields:
+              - name: label
+                type: string
+                required: true
+              - name: href
+                type: string
+                required: true
+      - name: services
+        label: Services and trust points
+        type: file
+        path: src/data/services.json
+        format: json
+        fields:
+          - name: services
+            label: Services
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: title
+                type: string
+                required: true
+              - name: description
+                type: text
+                required: true
+              - name: icon
+                type: string
+                description: Emoji or short icon text.
+          - name: trustPoints
+            label: Trust points
+            type: string
+            list: true

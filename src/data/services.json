@@ -1,0 +1,40 @@
+{
+  "services": [
+    {
+      "title": "Livestock Management",
+      "description": "Hands-on support for cattle and livestock operations, including practical handling, routine husbandry, and management planning.",
+      "icon": "🐂"
+    },
+    {
+      "title": "Breeding & AI Support",
+      "description": "Artificial insemination support, breeding plans, tagging, and animal handling services tailored to your herd and property.",
+      "icon": "🌾"
+    },
+    {
+      "title": "Mustering & Husbandry",
+      "description": "Mustering, parasite treatments, tagging, and day-to-day animal husbandry for small and large landholders.",
+      "icon": "🤠"
+    },
+    {
+      "title": "Farm Management",
+      "description": "Reliable property support for new landholders, hobby farmers, and established agricultural operations needing practical help.",
+      "icon": "🚜"
+    },
+    {
+      "title": "Forestry Mulching",
+      "description": "Property clean-up, vegetation control, rural access improvement, and site-first advice for managing land safely.",
+      "icon": "🌳"
+    },
+    {
+      "title": "Yard Design & Construction",
+      "description": "Hardwood entrances, yards, and rural infrastructure designed for safe livestock movement and durable day-to-day use.",
+      "icon": "🪵"
+    }
+  ],
+  "trustPoints": [
+    "Veteran-owned and practical by nature",
+    "Support for properties of all sizes",
+    "Clear communication and realistic plans",
+    "Livestock and land management experience"
+  ]
+}
